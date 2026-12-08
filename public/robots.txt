@@ -2,4 +2,4 @@ User-agent: *
 Allow: /
 Disallow: /api/
 
-Sitemap: https://tripti-mittal.vercel.app/sitemap.xml
+Sitemap: https://triptimittal.vercel.app/sitemap.xml
